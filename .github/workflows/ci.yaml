@@ -23,6 +23,8 @@ jobs:
   test:
     name: test (${{ matrix.elixir }}-erlang-${{ matrix.erlang }})
     runs-on: ubuntu-latest
+    env:
+      MIX_ENV: test
     strategy:
       fail-fast: false
       matrix:
@@ -77,8 +79,6 @@ jobs:
           mix format --check-formatted
           mix credo -a
           mix dialyzer
-        env:
-          MIX_ENV: test
 
       - name: Docs + hex build (latest only)
         if: matrix.latest
