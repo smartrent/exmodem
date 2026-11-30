@@ -13,5 +13,21 @@ checksum = "sha256:ab46737d9e3bf18cdef4db154ed20f59b86043be4494a88caab966c92d084
 url = "https://builds.hex.pm/builds/elixir/v1.19.2-otp-28.zip"
 
 [[tools.erlang]]
-version = "28.5"
+version = "28.5.0.9"
 backend = "core:erlang"
+
+[tools.erlang.options]
+precompiled_os = "ubuntu-24.04"
+
+[tools.erlang."platforms.linux-x64"]
+checksum = "sha256:3ad819b0b70b89312b7a9420ed0f77448a1f5970a5fb577bd44321231496c15d"
+url = "https://builds.hex.pm/builds/otp/amd64/ubuntu-24.04/OTP-28.5.0.9.tar.gz"
+
+[[tools.erlang]]
+version = "28.5.0.9"
+backend = "core:erlang"
+
+[tools.erlang."platforms.macos-arm64"]
+checksum = "sha256:3e072e843ea425d42d4ac6186f0ae9869737d0bd516b92229a7b84c2ef3f7b70"
+url = "https://github.com/erlef/otp_builds/releases/download/OTP-28.5.0.9/otp-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/erlef/otp_builds/releases/assets/787355969"
